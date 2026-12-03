@@ -1,26 +1,26 @@
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/iyiu9akhan/iyiu9akhan/refs/heads/main/img/iyiu9akhan.png" alt="Profile Banner" />
-
+ 
   <br /><br />
-
+ 
   <h1>Muhammad Sameer Khan</h1>
   <h3>Full Stack Developer (MERN)</h3>
 </div>
-
+ 
 ## 🧑‍💻 About Me
-
+ 
 <p align="justify">
 Focused <b>MERN Stack</b> Developer with 2+ years of hands-on experience in building and deploying scalable, user-friendly full-stack web applications. Skilled in React, Next.js, TypeScript, Node.js, Express.js and MongoDB, with strong experience in REST API development, authentication systems and responsive design. Capable of handling projects end to end, from design to deployment, and passionate about applying AI to solve real-world problems.
 </p>
-
+ 
 ## 🔧 Core Strengths
-
+ 
 - **Scalable & Clean Code**: reliable, maintainable full-stack architecture
 - **Fast Tech Adoption**: quick integration of modern web tools and AI capabilities
 - **Full Project Ownership**: end-to-end execution from development to deployment
-
+ 
 ## 🛠️ Skills
-
+ 
 <div align="center">
 <table>
   <tr>
@@ -84,75 +84,106 @@ Focused <b>MERN Stack</b> Developer with 2+ years of hands-on experience in buil
   </tr>
 </table>
 </div>
-
+ 
 ---
-
+ 
 ## 🚀 Projects
-
+ 
 <div align="center">
-<table width="100%">
+<table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="400" valign="top">
+      <h3>📘 <a href="https://iyiu9akhan-pizzahub.vercel.app/">PizzaHub</a></h3>
+    </td>
+    <td width="400" valign="top">
       <h3>📘 <a href="https://b14-a08-cat-hermione.vercel.app/">Hermione</a></h3>
     </td>
-    <td width="50%" valign="top">
-      <h3>📘 <a href="https://ph-a07-bazardor.vercel.app/">BazarDor (বাজার দর)</a></h3>
-    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="400" valign="top">
+      <p>A role-based pizza ordering and delivery platform with separate customer, vendor and admin dashboards, JWT-secured access control and Stripe-powered Premium subscriptions.</p>
+    </td>
+    <td width="400" valign="top">
       <p>A community donation and relief event management web app for organizing, discovering and joining local social initiatives across Bangladesh.</p>
     </td>
-    <td width="50%" valign="top">
-      <p>Track, monitor and compare daily market prices of essential commodities in Bangladesh, with clear price-trend indicators and a Bangla-first interface.</p>
+  </tr>
+  <tr>
+    <td width="400" valign="top">
+        <b>Frontend</b><br />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+        <img src="https://img.shields.io/badge/Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Motion" />
+        <br /><br />
+        <b>Backend &amp; Database</b><br />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+        <br /><br />
+        <b>Auth &amp; Payments</b><br />
+        <img src="https://img.shields.io/badge/Better_Auth-5A4FCF?style=flat-square" alt="Better Auth" />
+        <img src="https://img.shields.io/badge/Google_OAuth-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google OAuth" />
+        <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+        <br /><br />
+        <b>Services &amp; Deployment</b><br />
+        <img src="https://img.shields.io/badge/ImgBB-1E90FF?style=flat-square" alt="ImgBB" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+    </td>
+    <td width="400" valign="top">
+        <b>Frontend</b><br />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/daisyUI-5A0EF8?style=flat-square&logo=daisyui&logoColor=white" alt="daisyUI" />
+        <br /><br />
+        <b>Backend &amp; Database</b><br />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+        <br /><br />
+        <b>Auth</b><br />
+        <img src="https://img.shields.io/badge/Better_Auth-5A4FCF?style=flat-square" alt="Better Auth" />
+        <img src="https://img.shields.io/badge/Google_OAuth-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google OAuth" />
+        <br /><br />
+        <b>Deployment</b><br />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/OAuth_2.0_(Google)-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google OAuth" />
+    <td width="400" valign="middle">
+      <p>🔗 <a href="https://iyiu9akhan-pizzahub.vercel.app/"><b>Live Demo</b></a> &nbsp;•&nbsp; <a href="https://github.com/iyiu9akhan/pizzahub">Frontend Repo</a> &nbsp;•&nbsp; <a href="https://github.com/iyiu9akhan/pizzahub-server">Backend Repo</a></p>
     </td>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/BetterAuth-5A4FCF?style=flat-square" alt="BetterAuth" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="middle">
+    <td width="400" valign="middle">
       <p>🔗 <a href="https://b14-a08-cat-hermione.vercel.app/"><b>Live Demo</b></a></p>
-    </td>
-    <td width="50%" valign="middle">
-      <p>🔗 <a href="https://ph-a07-bazardor.vercel.app/"><b>Live Demo</b></a></p>
     </td>
   </tr>
 </table>
 </div>
-
+ 
 ---
-
+ 
 ## 📊 GitHub Statistics & Social
-
+ 
 <div align="center">
-<table width="100%">
+<table>
   <tr>
-    <td width="50%" align="center">
+    <td width="400" align="center">
       <h3>📊 Most Used Languages</h3>
     </td>
-    <td width="50%" align="center">
+    <td width="400" align="center">
       <h3>🌐 Let's Connect</h3>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://www.readmecodegen.com/custom-github-card-generator">
-        <img src="https://www.readmecodegen.com/api/github-stats/svg?username=iyiu9akhan&cardType=langs&showBorder=false&prs=false&issues=false&followers=false&following=false" alt="Most used languages on GitHub" width="100%" />
+    <td width="400" align="center" valign="middle">
+      <a href="https://github.com/iyiu9akhan">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iyiu9akhan&layout=compact&hide_title=true&hide_border=true&theme=transparent&text_color=768390&card_width=380" alt="Most used languages on GitHub" width="380" />
       </a>
     </td>
-    <td width="50%" align="center" valign="middle">
+    <td width="400" align="center" valign="middle">
       <div align="center">
         <a href="https://www.linkedin.com/in/iyiu9akhan/"><img src="https://www.readmecodegen.com/api/social-icon?name=linkedin&size=60&background=%23f3f4f6&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fiyiu9akhan%2F" alt="LinkedIn" /></a>
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -170,11 +201,12 @@ Focused <b>MERN Stack</b> Developer with 2+ years of hands-on experience in buil
   </tr>
 </table>
 </div>
-
+ 
 ---
-
+ 
 ## 🧩 Code Contributions
-
+ 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iyiu9akhan/iyiu9akhan/output/snake.svg" alt="GitHub contribution snake animation" />
 </p>
+ 
